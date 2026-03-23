@@ -1,0 +1,2302 @@
+{
+  "apotheosis": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/apotheosis-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/apotheosis-event.webp"
+  },
+  "maul": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/maul-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/maul-event.webp"
+  },
+  "apparition": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/apparition-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/apparition-event.webp"
+  },
+  "brightest_flame": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/brightest-flame-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/brightest-flame-event.webp"
+  },
+  "feeding_frenzy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/feeding-frenzy-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/feeding-frenzy-event.webp"
+  },
+  "exterminate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/exterminate-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/exterminate-event.webp"
+  },
+  "enlightenment": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/enlightenment-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/enlightenment-event.webp"
+  },
+  "byrd_swoop": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/byrd-swoop-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/byrd-swoop-event.webp"
+  },
+  "metamorphosis": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/metamorphosis-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/metamorphosis-event.webp"
+  },
+  "neows_fury": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/neows-fury-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/neows-fury-event.webp"
+  },
+  "peck": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/peck-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/peck-event.webp"
+  },
+  "toric_toughness": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/toric-toughness-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/toric-toughness-event.webp"
+  },
+  "squash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/squash-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/squash-event.webp"
+  },
+  "relax": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/relax-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/relax-event.webp"
+  },
+  "whistle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/whistle-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/whistle-event.webp"
+  },
+  "wish": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/wish-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/wish-event.webp"
+  },
+  "afterlife": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/afterlife-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/afterlife-necrobinder.webp"
+  },
+  "bury": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bury-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bury-necrobinder.webp"
+  },
+  "calcify": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/calcify-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/calcify-necrobinder.webp"
+  },
+  "bodyguard": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bodyguard-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bodyguard-necrobinder.webp"
+  },
+  "banshees_cry": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/banshees-cry-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/banshees-cry-necrobinder.webp"
+  },
+  "blight_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/blight-strike-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/blight-strike-necrobinder.webp"
+  },
+  "borrowed_time": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/borrowed-time-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/borrowed-time-necrobinder.webp"
+  },
+  "bone_shards": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bone-shards-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bone-shards-necrobinder.webp"
+  },
+  "call_of_the_void": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/call-of-the-void-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/call-of-the-void-necrobinder.webp"
+  },
+  "deathbringer": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/deathbringer-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/deathbringer-necrobinder.webp"
+  },
+  "death_march": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/death-march-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/death-march-necrobinder.webp"
+  },
+  "capture_spirit": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/capture-spirit-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/capture-spirit-necrobinder.webp"
+  },
+  "deaths_door": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/deaths-door-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/deaths-door-necrobinder.webp"
+  },
+  "countdown": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/countdown-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/countdown-necrobinder.webp"
+  },
+  "danse_macabre": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/danse-macabre-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/danse-macabre-necrobinder.webp"
+  },
+  "cleanse": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cleanse-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cleanse-necrobinder.webp"
+  },
+  "debilitate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/debilitate-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/debilitate-necrobinder.webp"
+  },
+  "defend_necrobinder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-necrobinder.webp"
+  },
+  "defile": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defile-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/defile-necrobinder.webp"
+  },
+  "demesne": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/demesne-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/demesne-necrobinder.webp"
+  },
+  "devour_life": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/devour-life-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/devour-life-necrobinder.webp"
+  },
+  "delay": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/delay-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/delay-necrobinder.webp"
+  },
+  "dirge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dirge-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dirge-necrobinder.webp"
+  },
+  "defy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defy-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/defy-necrobinder.webp"
+  },
+  "drain_power": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/drain-power-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/drain-power-necrobinder.webp"
+  },
+  "dredge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dredge-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dredge-necrobinder.webp"
+  },
+  "end_of_days": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/end-of-days-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/end-of-days-necrobinder.webp"
+  },
+  "fetch": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fetch-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fetch-necrobinder.webp"
+  },
+  "eradicate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/eradicate-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/eradicate-necrobinder.webp"
+  },
+  "eidolon": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/eidolon-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/eidolon-necrobinder.webp"
+  },
+  "enfeebling_touch": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/enfeebling-touch-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/enfeebling-touch-necrobinder.webp"
+  },
+  "fear": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fear-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fear-necrobinder.webp"
+  },
+  "flatten": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/flatten-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/flatten-necrobinder.webp"
+  },
+  "hang": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hang-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hang-necrobinder.webp"
+  },
+  "haunt": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/haunt-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/haunt-necrobinder.webp"
+  },
+  "grave_warden": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/grave-warden-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/grave-warden-necrobinder.webp"
+  },
+  "graveblast": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/graveblast-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/graveblast-necrobinder.webp"
+  },
+  "friendship": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/friendship-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/friendship-necrobinder.webp"
+  },
+  "glimpse_beyond": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/glimpse-beyond-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/glimpse-beyond-necrobinder.webp"
+  },
+  "forbidden_grimoire": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/forbidden-grimoire-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/forbidden-grimoire-necrobinder.webp"
+  },
+  "high_five": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/high-five-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/high-five-necrobinder.webp"
+  },
+  "negative_pulse": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/negative-pulse-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/negative-pulse-necrobinder.webp"
+  },
+  "necro_mastery": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/necro-mastery-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/necro-mastery-necrobinder.webp"
+  },
+  "invoke": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/invoke-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/invoke-necrobinder.webp"
+  },
+  "legion_of_bone": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/legion-of-bone-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/legion-of-bone-necrobinder.webp"
+  },
+  "melancholy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/melancholy-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/melancholy-necrobinder.webp"
+  },
+  "lethality": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/lethality-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/lethality-necrobinder.webp"
+  },
+  "misery": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/misery-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/misery-necrobinder.webp"
+  },
+  "pull_aggro": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pull-aggro-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pull-aggro-necrobinder.webp"
+  },
+  "poke": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/poke-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/poke-necrobinder.webp"
+  },
+  "no_escape": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/no-escape-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/no-escape-necrobinder.webp"
+  },
+  "pagestorm": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pagestorm-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pagestorm-necrobinder.webp"
+  },
+  "oblivion": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/oblivion-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/oblivion-necrobinder.webp"
+  },
+  "parse": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/parse-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/parse-necrobinder.webp"
+  },
+  "protector": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/protector-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/protector-necrobinder.webp"
+  },
+  "neurosurge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/neurosurge-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/neurosurge-necrobinder.webp"
+  },
+  "pull_from_below": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pull-from-below-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pull-from-below-necrobinder.webp"
+  },
+  "putrefy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/putrefy-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/putrefy-necrobinder.webp"
+  },
+  "rattle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rattle-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rattle-necrobinder.webp"
+  },
+  "reave": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/reave-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/reave-necrobinder.webp"
+  },
+  "reaper_form": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/reaper-form-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/reaper-form-necrobinder.webp"
+  },
+  "reap": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/reap-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/reap-necrobinder.webp"
+  },
+  "right_hand_hand": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/right-hand-hand-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/right-hand-hand-necrobinder.webp"
+  },
+  "reanimate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/reanimate-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/reanimate-necrobinder.webp"
+  },
+  "sacrifice": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sacrifice-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sacrifice-necrobinder.webp"
+  },
+  "scourge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/scourge-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/scourge-necrobinder.webp"
+  },
+  "seance": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/seance-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/seance-necrobinder.webp"
+  },
+  "sculpting_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sculpting-strike-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sculpting-strike-necrobinder.webp"
+  },
+  "shroud": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shroud-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shroud-necrobinder.webp"
+  },
+  "shared_fate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shared-fate-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shared-fate-necrobinder.webp"
+  },
+  "sentry_mode": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sentry-mode-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sentry-mode-necrobinder.webp"
+  },
+  "severance": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/severance-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/severance-necrobinder.webp"
+  },
+  "soul_storm": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/soul-storm-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/soul-storm-necrobinder.webp"
+  },
+  "sic_em": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sic-em-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sic-em-necrobinder.webp"
+  },
+  "sleight_of_flesh": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sleight-of-flesh-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sleight-of-flesh-necrobinder.webp"
+  },
+  "spur": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/spur-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/spur-necrobinder.webp"
+  },
+  "squeeze": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/squeeze-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/squeeze-necrobinder.webp"
+  },
+  "snap": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/snap-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/snap-necrobinder.webp"
+  },
+  "sow": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sow-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sow-necrobinder.webp"
+  },
+  "spirit_of_ash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/spirit-of-ash-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/spirit-of-ash-necrobinder.webp"
+  },
+  "strike_necrobinder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-necrobinder.webp"
+  },
+  "the_scythe": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/the-scythe-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/the-scythe-necrobinder.webp"
+  },
+  "transfigure": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/transfigure-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/transfigure-necrobinder.webp"
+  },
+  "wisp": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/wisp-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/wisp-necrobinder.webp"
+  },
+  "veilpiercer": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/veilpiercer-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/veilpiercer-necrobinder.webp"
+  },
+  "times_up": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/times-up-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/times-up-necrobinder.webp"
+  },
+  "unleash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/unleash-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/unleash-necrobinder.webp"
+  },
+  "undeath": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/undeath-necrobinder.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/undeath-necrobinder.webp"
+  },
+  "begone": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/begone-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/begone-the-regent.webp"
+  },
+  "beat_into_shape": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/beat-into-shape-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/beat-into-shape-the-regent.webp"
+  },
+  "byrdonis_egg": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/byrdonis-egg-quest.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/byrdonis-egg-quest.webp"
+  },
+  "alignment": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/alignment-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/alignment-the-regent.webp"
+  },
+  "lantern_key": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/lantern-key-quest.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/lantern-key-quest.webp"
+  },
+  "astral_pulse": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/astral-pulse-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/astral-pulse-the-regent.webp"
+  },
+  "spoils_map": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/spoils-map-quest.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/spoils-map-quest.webp"
+  },
+  "arsenal": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/arsenal-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/arsenal-the-regent.webp"
+  },
+  "big_bang": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/big-bang-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/big-bang-the-regent.webp"
+  },
+  "charge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/charge-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/charge-the-regent.webp"
+  },
+  "black_hole": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/black-hole-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/black-hole-the-regent.webp"
+  },
+  "child_of_the_stars": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/child-of-the-stars-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/child-of-the-stars-the-regent.webp"
+  },
+  "celestial_might": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/celestial-might-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/celestial-might-the-regent.webp"
+  },
+  "bombardment": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bombardment-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bombardment-the-regent.webp"
+  },
+  "bundle_of_joy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bundle-of-joy-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bundle-of-joy-the-regent.webp"
+  },
+  "bulwark": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bulwark-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bulwark-the-regent.webp"
+  },
+  "cloak_of_stars": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cloak-of-stars-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cloak-of-stars-the-regent.webp"
+  },
+  "conqueror": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/conqueror-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/conqueror-the-regent.webp"
+  },
+  "crescent_spear": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/crescent-spear-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/crescent-spear-the-regent.webp"
+  },
+  "cosmic_indifference": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cosmic-indifference-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cosmic-indifference-the-regent.webp"
+  },
+  "collision_course": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/collision-course-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/collision-course-the-regent.webp"
+  },
+  "crash_landing": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/crash-landing-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/crash-landing-the-regent.webp"
+  },
+  "comet": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/comet-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/comet-the-regent.webp"
+  },
+  "convergence": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/convergence-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/convergence-the-regent.webp"
+  },
+  "crush_under": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/crush-under-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/crush-under-the-regent.webp"
+  },
+  "furnace": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/furnace-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/furnace-the-regent.webp"
+  },
+  "devastate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/devastate-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/devastate-the-regent.webp"
+  },
+  "foregone_conclusion": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/foregone-conclusion-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/foregone-conclusion-the-regent.webp"
+  },
+  "falling_star": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/falling-star-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/falling-star-the-regent.webp"
+  },
+  "defend_regent": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-the-regent.webp"
+  },
+  "dying_star": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dying-star-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dying-star-the-regent.webp"
+  },
+  "decisions_decisions": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/decisions-decisions-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/decisions-decisions-the-regent.webp"
+  },
+  "glimmer": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/glimmer-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/glimmer-the-regent.webp"
+  },
+  "gamma_blast": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/gamma-blast-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/gamma-blast-the-regent.webp"
+  },
+  "guards": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/guards-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/guards-the-regent.webp"
+  },
+  "gather_light": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/gather-light-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/gather-light-the-regent.webp"
+  },
+  "genesis": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/genesis-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/genesis-the-regent.webp"
+  },
+  "glow": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/glow-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/glow-the-regent.webp"
+  },
+  "guiding_star": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/guiding-star-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/guiding-star-the-regent.webp"
+  },
+  "glitterstream": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/glitterstream-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/glitterstream-the-regent.webp"
+  },
+  "hammer_time": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hammer-time-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hammer-time-the-regent.webp"
+  },
+  "heavenly_drill": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/heavenly-drill-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/heavenly-drill-the-regent.webp"
+  },
+  "hidden_cache": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hidden-cache-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hidden-cache-the-regent.webp"
+  },
+  "kingly_punch": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/kingly-punch-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/kingly-punch-the-regent.webp"
+  },
+  "hegemony": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hegemony-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hegemony-the-regent.webp"
+  },
+  "kingly_kick": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/kingly-kick-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/kingly-kick-the-regent.webp"
+  },
+  "heirloom_hammer": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/heirloom-hammer-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/heirloom-hammer-the-regent.webp"
+  },
+  "i_am_invincible": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/i-am-invincible-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/i-am-invincible-the-regent.webp"
+  },
+  "lunar_blast": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/lunar-blast-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/lunar-blast-the-regent.webp"
+  },
+  "meteor_shower": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/meteor-shower-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/meteor-shower-the-regent.webp"
+  },
+  "knockout_blow": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/knockout-blow-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/knockout-blow-the-regent.webp"
+  },
+  "monarchs_gaze": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/monarchs-gaze-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/monarchs-gaze-the-regent.webp"
+  },
+  "know_thy_place": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/know-thy-place-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/know-thy-place-the-regent.webp"
+  },
+  "manifest_authority": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/manifest-authority-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/manifest-authority-the-regent.webp"
+  },
+  "largesse": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/largesse-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/largesse-the-regent.webp"
+  },
+  "make_it_so": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/make-it-so-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/make-it-so-the-regent.webp"
+  },
+  "patter": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/patter-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/patter-the-regent.webp"
+  },
+  "pale_blue_dot": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pale-blue-dot-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pale-blue-dot-the-regent.webp"
+  },
+  "photon_cut": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/photon-cut-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/photon-cut-the-regent.webp"
+  },
+  "neutron_aegis": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/neutron-aegis-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/neutron-aegis-the-regent.webp"
+  },
+  "monologue": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/monologue-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/monologue-the-regent.webp"
+  },
+  "particle_wall": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/particle-wall-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/particle-wall-the-regent.webp"
+  },
+  "orbit": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/orbit-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/orbit-the-regent.webp"
+  },
+  "parry": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/parry-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/parry-the-regent.webp"
+  },
+  "resonance": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/resonance-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/resonance-the-regent.webp"
+  },
+  "royal_gamble": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/royal-gamble-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/royal-gamble-the-regent.webp"
+  },
+  "prophesize": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/prophesize-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/prophesize-the-regent.webp"
+  },
+  "reflect": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/reflect-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/reflect-the-regent.webp"
+  },
+  "refine_blade": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/refine-blade-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/refine-blade-the-regent.webp"
+  },
+  "radiate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/radiate-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/radiate-the-regent.webp"
+  },
+  "quasar": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/quasar-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/quasar-the-regent.webp"
+  },
+  "pillar_of_creation": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pillar-of-creation-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pillar-of-creation-the-regent.webp"
+  },
+  "royalties": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/royalties-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/royalties-the-regent.webp"
+  },
+  "stardust": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/stardust-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/stardust-the-regent.webp"
+  },
+  "shining_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shining-strike-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shining-strike-the-regent.webp"
+  },
+  "spoils_of_battle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/spoils-of-battle-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/spoils-of-battle-the-regent.webp"
+  },
+  "spectrum_shift": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/spectrum-shift-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/spectrum-shift-the-regent.webp"
+  },
+  "seeking_edge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/seeking-edge-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/seeking-edge-the-regent.webp"
+  },
+  "solar_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/solar-strike-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/solar-strike-the-regent.webp"
+  },
+  "seven_stars": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/seven-stars-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/seven-stars-the-regent.webp"
+  },
+  "the_smith": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/the-smith-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/the-smith-the-regent.webp"
+  },
+  "strike_regent": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-the-regent.webp"
+  },
+  "sword_sage": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sword-sage-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sword-sage-the-regent.webp"
+  },
+  "tyranny": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tyranny-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tyranny-the-regent.webp"
+  },
+  "summon_forth": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/summon-forth-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/summon-forth-the-regent.webp"
+  },
+  "supermassive": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/supermassive-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/supermassive-the-regent.webp"
+  },
+  "terraforming": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/terraforming-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/terraforming-the-regent.webp"
+  },
+  "the_sealed_throne": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/the-sealed-throne-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/the-sealed-throne-the-regent.webp"
+  },
+  "barrage": {
+    "normal": "https://cdn.sts2-wiki.org/cards/barrage.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/barrage-defect.webp"
+  },
+  "venerate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/venerate-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/venerate-the-regent.webp"
+  },
+  "beam_cell": {
+    "normal": "https://cdn.sts2-wiki.org/cards/beam_cell.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/beam-cell-defect.webp"
+  },
+  "wrought_in_war": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/wrought-in-war-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/wrought-in-war-the-regent.webp"
+  },
+  "ball_lightning": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/ball-lightning-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ball-lightning-defect.webp"
+  },
+  "adaptive_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/adaptive-strike-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/adaptive-strike-defect.webp"
+  },
+  "all_for_one": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/all-for-one-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/all-for-one-defect.webp"
+  },
+  "void_form": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/void-form-the-regent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/void-form-the-regent.webp"
+  },
+  "chaos": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/chaos-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/chaos-defect.webp"
+  },
+  "boot_sequence": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/boot-sequence-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/boot-sequence-defect.webp"
+  },
+  "biased_cognition": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/biased-cognition-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/biased-cognition-defect.webp"
+  },
+  "buffer": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/buffer-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/buffer-defect.webp"
+  },
+  "boost_away": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/boost-away-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/boost-away-defect.webp"
+  },
+  "charge_battery": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/charge-battery-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/charge-battery-defect.webp"
+  },
+  "capacitor": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/capacitor-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/capacitor-defect.webp"
+  },
+  "bulk_up": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bulk-up-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bulk-up-defect.webp"
+  },
+  "chill": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/chill-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/chill-defect.webp"
+  },
+  "cold_snap": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cold-snap-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cold-snap-defect.webp"
+  },
+  "claw": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/claw-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/claw-defect.webp"
+  },
+  "compile_driver": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/compile-driver-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/compile-driver-defect.webp"
+  },
+  "compact": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/compact-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/compact-defect.webp"
+  },
+  "coolant": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/coolant-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/coolant-defect.webp"
+  },
+  "coolheaded": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/coolheaded-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/coolheaded-defect.webp"
+  },
+  "consuming_shadow": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/consuming-shadow-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/consuming-shadow-defect.webp"
+  },
+  "defragment": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defragment-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/defragment-defect.webp"
+  },
+  "echo_form": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/echo-form-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/echo-form-defect.webp"
+  },
+  "energy_surge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/energy-surge-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/energy-surge-defect.webp"
+  },
+  "creative_ai": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/creative-ai-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/creative-ai-defect.webp"
+  },
+  "darkness": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/darkness-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/darkness-defect.webp"
+  },
+  "defend_defect": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-defect.webp"
+  },
+  "double_energy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/double-energy-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/double-energy-defect.webp"
+  },
+  "dualcast": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dualcast-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dualcast-defect.webp"
+  },
+  "feral": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/feral-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/feral-defect.webp"
+  },
+  "focused_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/focused-strike-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/focused-strike-defect.webp"
+  },
+  "genetic_algorithm": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/genetic-algorithm-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/genetic-algorithm-defect.webp"
+  },
+  "glacier": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/glacier-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/glacier-defect.webp"
+  },
+  "fight_through": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fight-through-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fight-through-defect.webp"
+  },
+  "flak_cannon": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/flak-cannon-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/flak-cannon-defect.webp"
+  },
+  "fusion": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fusion-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fusion-defect.webp"
+  },
+  "ftl": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/ftl-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ftl-defect.webp"
+  },
+  "hotfix": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hotfix-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hotfix-defect.webp"
+  },
+  "go_for_the_eyes": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/go-for-the-eyes-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/go-for-the-eyes-defect.webp"
+  },
+  "hologram": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hologram-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hologram-defect.webp"
+  },
+  "glasswork": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/glasswork-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/glasswork-defect.webp"
+  },
+  "hello_world": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/hello-world-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/hello-world-event.webp"
+  },
+  "gunk_up": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/gunk-up-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/gunk-up-defect.webp"
+  },
+  "hailstorm": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hailstorm-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hailstorm-defect.webp"
+  },
+  "helix_drill": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/helix-drill-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/helix-drill-defect.webp"
+  },
+  "loop": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/loop-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/loop-defect.webp"
+  },
+  "ice_lance": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/ice-lance-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ice-lance-defect.webp"
+  },
+  "hyperbeam": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hyperbeam-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hyperbeam-defect.webp"
+  },
+  "lightning_rod": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/lightning-rod-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/lightning-rod-defect.webp"
+  },
+  "machine_learning": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/machine-learning-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/machine-learning-defect.webp"
+  },
+  "ignition": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/ignition-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ignition-defect.webp"
+  },
+  "iteration": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/iteration-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/iteration-defect.webp"
+  },
+  "leap": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/leap-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/leap-defect.webp"
+  },
+  "meteor_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/meteor-strike-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/meteor-strike-defect.webp"
+  },
+  "multi_cast": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/multi-cast-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/multi-cast-defect.webp"
+  },
+  "quadcast": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/quadcast-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/quadcast-defect.webp"
+  },
+  "rainbow": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rainbow-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rainbow-defect.webp"
+  },
+  "null": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/null-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/null-defect.webp"
+  },
+  "overclock": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/overclock-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/overclock-defect.webp"
+  },
+  "momentum_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/momentum-strike-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/momentum-strike-defect.webp"
+  },
+  "modded": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/modded-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/modded-defect.webp"
+  },
+  "scrape": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/scrape-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/scrape-defect.webp"
+  },
+  "rebound": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/rebound-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/rebound-event.webp"
+  },
+  "rip_and_tear": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/rip-and-tear-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rip-and-tear-event.webp"
+  },
+  "scavenge": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/scavenge-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/scavenge-defect.webp"
+  },
+  "reboot": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/reboot-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/reboot-defect.webp"
+  },
+  "refract": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/refract-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/refract-defect.webp"
+  },
+  "shadow_shield": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shadow-shield-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shadow-shield-defect.webp"
+  },
+  "rocket_punch": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rocket-punch-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rocket-punch-defect.webp"
+  },
+  "smokestack": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/smokestack-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/smokestack-defect.webp"
+  },
+  "strike_defect": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-defect.webp"
+  },
+  "storm": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/storm-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/storm-defect.webp"
+  },
+  "shatter": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shatter-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shatter-defect.webp"
+  },
+  "stack": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/stack-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/stack-event.webp"
+  },
+  "signal_boost": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/signal-boost-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/signal-boost-defect.webp"
+  },
+  "skim": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/skim-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/skim-defect.webp"
+  },
+  "spinner": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/spinner-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/spinner-defect.webp"
+  },
+  "tesla_coil": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tesla-coil-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tesla-coil-defect.webp"
+  },
+  "tempest": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tempest-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tempest-defect.webp"
+  },
+  "synchronize": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/synchronize-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/synchronize-defect.webp"
+  },
+  "synthesis": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/synthesis-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/synthesis-defect.webp"
+  },
+  "subroutine": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/subroutine-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/subroutine-defect.webp"
+  },
+  "supercritical": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/supercritical-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/supercritical-defect.webp"
+  },
+  "sunder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sunder-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sunder-defect.webp"
+  },
+  "sweeping_beam": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sweeping-beam-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sweeping-beam-defect.webp"
+  },
+  "thunder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/thunder-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/thunder-defect.webp"
+  },
+  "uproar": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/uproar-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/uproar-defect.webp"
+  },
+  "zap": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/zap-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/zap-defect.webp"
+  },
+  "trash_to_treasure": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/trash-to-treasure-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/trash-to-treasure-defect.webp"
+  },
+  "voltaic": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/voltaic-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/voltaic-defect.webp"
+  },
+  "white_noise": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/white-noise-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/white-noise-defect.webp"
+  },
+  "alchemize": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/alchemize-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/alchemize-colorless.webp"
+  },
+  "turbo": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/turbo-defect.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/turbo-defect.webp"
+  },
+  "anointed": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/anointed-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/anointed-colorless.webp"
+  },
+  "automation": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/automation-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/automation-colorless.webp"
+  },
+  "calamity": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/calamity-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/calamity-colorless.webp"
+  },
+  "beat_down": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/beat-down-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/beat-down-colorless.webp"
+  },
+  "bolas": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bolas-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bolas-colorless.webp"
+  },
+  "catastrophe": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/catastrophe-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/catastrophe-colorless.webp"
+  },
+  "believe_in_you": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/believe-in-you-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/believe-in-you-colorless.webp"
+  },
+  "beacon_of_hope": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/beacon-of-hope-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/beacon-of-hope-colorless.webp"
+  },
+  "dramatic_entrance": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dramatic-entrance-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dramatic-entrance-colorless.webp"
+  },
+  "discovery": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/discovery-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/discovery-colorless.webp"
+  },
+  "eternal_armor": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/eternal-armor-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/eternal-armor-colorless.webp"
+  },
+  "fasten": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fasten-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fasten-colorless.webp"
+  },
+  "equilibrium": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/equilibrium-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/equilibrium-colorless.webp"
+  },
+  "dark_shackles": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dark-shackles-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dark-shackles-colorless.webp"
+  },
+  "entropy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/entropy-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/entropy-colorless.webp"
+  },
+  "coordinate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/coordinate-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/coordinate-colorless.webp"
+  },
+  "hidden_gem": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hidden-gem-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hidden-gem-colorless.webp"
+  },
+  "huddle_up": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/huddle-up-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/huddle-up-colorless.webp"
+  },
+  "finesse": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/finesse-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/finesse-colorless.webp"
+  },
+  "gang_up": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/gang-up-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/gang-up-colorless.webp"
+  },
+  "fisticuffs": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fisticuffs-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fisticuffs-colorless.webp"
+  },
+  "hand_of_greed": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hand-of-greed-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hand-of-greed-colorless.webp"
+  },
+  "flash_of_steel": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/flash-of-steel-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/flash-of-steel-colorless.webp"
+  },
+  "gold_axe": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/gold-axe-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/gold-axe-colorless.webp"
+  },
+  "impatience": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/impatience-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/impatience-colorless.webp"
+  },
+  "jackpot": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/jackpot-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/jackpot-colorless.webp"
+  },
+  "knockdown": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/knockdown-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/knockdown-colorless.webp"
+  },
+  "mayhem": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/mayhem-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/mayhem-colorless.webp"
+  },
+  "master_of_strategy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/master-of-strategy-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/master-of-strategy-colorless.webp"
+  },
+  "intercept": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/intercept-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/intercept-colorless.webp"
+  },
+  "lift": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/lift-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/lift-colorless.webp"
+  },
+  "jack_of_all_trades": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/jack-of-all-trades-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/jack-of-all-trades-colorless.webp"
+  },
+  "prep_time": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/prep-time-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/prep-time-colorless.webp"
+  },
+  "mind_blast": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/mind-blast-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/mind-blast-colorless.webp"
+  },
+  "production": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/production-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/production-colorless.webp"
+  },
+  "panache": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/panache-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/panache-colorless.webp"
+  },
+  "panic_button": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/panic-button-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/panic-button-colorless.webp"
+  },
+  "mimic": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/mimic-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/mimic-colorless.webp"
+  },
+  "nostalgia": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/nostalgia-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/nostalgia-colorless.webp"
+  },
+  "omnislice": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/omnislice-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/omnislice-colorless.webp"
+  },
+  "prolong": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/prolong-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/prolong-colorless.webp"
+  },
+  "prowess": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/prowess-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/prowess-colorless.webp"
+  },
+  "rolling_boulder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rolling-boulder-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rolling-boulder-colorless.webp"
+  },
+  "rally": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rally-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rally-colorless.webp"
+  },
+  "restlessness": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/restlessness-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/restlessness-colorless.webp"
+  },
+  "salvo": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/salvo-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/salvo-colorless.webp"
+  },
+  "rend": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rend-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rend-colorless.webp"
+  },
+  "purity": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/purity-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/purity-colorless.webp"
+  },
+  "stratagem": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/stratagem-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/stratagem-colorless.webp"
+  },
+  "splash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/splash-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/splash-colorless.webp"
+  },
+  "scrawl": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/scrawl-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/scrawl-colorless.webp"
+  },
+  "secret_technique": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/secret-technique-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/secret-technique-colorless.webp"
+  },
+  "shockwave": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shockwave-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shockwave-colorless.webp"
+  },
+  "secret_weapon": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/secret-weapon-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/secret-weapon-colorless.webp"
+  },
+  "tag_team": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tag-team-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tag-team-colorless.webp"
+  },
+  "seeker_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/seeker-strike-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/seeker-strike-colorless.webp"
+  },
+  "the_bomb": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/the-bomb-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/the-bomb-colorless.webp"
+  },
+  "thrumming_hatchet": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/thrumming-hatchet-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/thrumming-hatchet-colorless.webp"
+  },
+  "beckon": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/beckon-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/beckon-status.webp"
+  },
+  "the_gambit": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/the-gambit-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/the-gambit-colorless.webp"
+  },
+  "ultimate_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/ultimate-strike-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ultimate-strike-colorless.webp"
+  },
+  "volley": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/volley-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/volley-colorless.webp"
+  },
+  "thinking_ahead": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/thinking-ahead-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/thinking-ahead-colorless.webp"
+  },
+  "ultimate_defend": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/ultimate-defend-colorless.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ultimate-defend-colorless.webp"
+  },
+  "burn": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/burn-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/burn-status.webp"
+  },
+  "dazed": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/dazed-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/dazed-status.webp"
+  },
+  "soot": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/soot-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/soot-status.webp"
+  },
+  "frantic_escape": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/frantic-escape-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/frantic-escape-status.webp"
+  },
+  "toxic": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/toxic-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/toxic-status.webp"
+  },
+  "slimed": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/slimed-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/slimed-status.webp"
+  },
+  "infection": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/infection-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/infection-status.webp"
+  },
+  "debris": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/debris-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/debris-status.webp"
+  },
+  "void": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/void-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/void-status.webp"
+  },
+  "mind_rot": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/mind-rot-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/mind-rot-token.webp"
+  },
+  "wound": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/wound-status.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/wound-status.webp"
+  },
+  "minion_dive_bomb": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/minion-dive-bomb-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/minion-dive-bomb-token.webp"
+  },
+  "fuel": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/fuel-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fuel-token.webp"
+  },
+  "disintegration": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/disintegration-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/disintegration-token.webp"
+  },
+  "luminesce": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/luminesce-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/luminesce-token.webp"
+  },
+  "giant_rock": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/giant-rock-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/giant-rock-token.webp"
+  },
+  "sloth": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/sloth-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/sloth-token.webp"
+  },
+  "minion_sacrifice": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/minion-sacrifice-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/minion-sacrifice-token.webp"
+  },
+  "waste_away": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/waste-away-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/waste-away-token.webp"
+  },
+  "minion_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/minion-strike-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/minion-strike-token.webp"
+  },
+  "sweeping_gaze": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/sweeping-gaze-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sweeping-gaze-token.webp"
+  },
+  "sovereign_blade": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/sovereign-blade-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sovereign-blade-token.webp"
+  },
+  "soul": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/soul-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/soul-token.webp"
+  },
+  "shiv": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/shiv-token.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shiv-token.webp"
+  },
+  "doubt": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/doubt-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/doubt-curse.webp"
+  },
+  "enthralled": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/enthralled-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/enthralled-curse.webp"
+  },
+  "curse_of_the_bell": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/curse-of-the-bell-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/curse-of-the-bell-curse.webp"
+  },
+  "bad_luck": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/bad-luck-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/bad-luck-curse.webp"
+  },
+  "ascenders_bane": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/ascenders-bane-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/ascenders-bane-curse.webp"
+  },
+  "decay": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/decay-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/decay-curse.webp"
+  },
+  "debt": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/debt-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/debt-curse.webp"
+  },
+  "clumsy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/clumsy-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/clumsy-curse.webp"
+  },
+  "injury": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/injury-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/injury-curse.webp"
+  },
+  "greed": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/greed-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/greed-curse.webp"
+  },
+  "folly": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/folly-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/folly-curse.webp"
+  },
+  "shame": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/shame-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/shame-curse.webp"
+  },
+  "regret": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/regret-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/regret-curse.webp"
+  },
+  "normality": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/normality-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/normality-curse.webp"
+  },
+  "guilty": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/guilty-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/guilty-curse.webp"
+  },
+  "poor_sleep": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/poor-sleep-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/poor-sleep-curse.webp"
+  },
+  "spore_mind": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/spore-mind-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/spore-mind-curse.webp"
+  },
+  "bash": {
+    "normal": "https://cdn.sts2-wiki.org/cards/bash.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bash-ironclad.webp"
+  },
+  "writhe": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/writhe-curse.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/writhe-curse.webp"
+  },
+  "armaments": {
+    "normal": "https://cdn.sts2-wiki.org/cards/armaments.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/armaments-ironclad.webp"
+  },
+  "ashen_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards/ashen_strike.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ashen-strike-ironclad.webp"
+  },
+  "barricade": {
+    "normal": "https://cdn.sts2-wiki.org/cards/barricade.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/barricade-ironclad.webp"
+  },
+  "anger": {
+    "normal": "https://cdn.sts2-wiki.org/cards/anger.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/anger-ironclad.webp"
+  },
+  "aggression": {
+    "normal": "https://cdn.sts2-wiki.org/cards/aggression.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/aggression-ironclad.webp"
+  },
+  "bludgeon": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bludgeon-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bludgeon-ironclad.webp"
+  },
+  "breakthrough": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/breakthrough-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/breakthrough-ironclad.webp"
+  },
+  "blood_wall": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/blood-wall-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/blood-wall-ironclad.webp"
+  },
+  "break": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/break-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/break-ironclad.webp"
+  },
+  "battle_trance": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/battle-trance-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/battle-trance-ironclad.webp"
+  },
+  "bloodletting": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bloodletting-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bloodletting-ironclad.webp"
+  },
+  "brand": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/brand-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/brand-ironclad.webp"
+  },
+  "body_slam": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/body-slam-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/body-slam-ironclad.webp"
+  },
+  "bully": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bully-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bully-ironclad.webp"
+  },
+  "corruption": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/corruption-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/corruption-ironclad.webp"
+  },
+  "cinder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cinder-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cinder-ironclad.webp"
+  },
+  "conflagration": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/conflagration-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/conflagration-ironclad.webp"
+  },
+  "burning_pact": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/burning-pact-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/burning-pact-ironclad.webp"
+  },
+  "cascade": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cascade-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cascade-ironclad.webp"
+  },
+  "colossus": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/colossus-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/colossus-ironclad.webp"
+  },
+  "clash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/clash-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/clash-event.webp"
+  },
+  "cruelty": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cruelty-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cruelty-ironclad.webp"
+  },
+  "defend_ironclad": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-ironclad.webp"
+  },
+  "dominate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dominate-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dominate-ironclad.webp"
+  },
+  "crimson_mantle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/crimson-mantle-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/crimson-mantle-ironclad.webp"
+  },
+  "dismantle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dismantle-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dismantle-ironclad.webp"
+  },
+  "demonic_shield": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/demonic-shield-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/demonic-shield-ironclad.webp"
+  },
+  "demon_form": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/demon-form-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/demon-form-ironclad.webp"
+  },
+  "dark_embrace": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dark-embrace-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dark-embrace-ironclad.webp"
+  },
+  "fiend_fire": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fiend-fire-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fiend-fire-ironclad.webp"
+  },
+  "feel_no_pain": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/feel-no-pain-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/feel-no-pain-ironclad.webp"
+  },
+  "drum_of_battle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/drum-of-battle-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/drum-of-battle-ironclad.webp"
+  },
+  "evil_eye": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/evil-eye-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/evil-eye-ironclad.webp"
+  },
+  "dual_wield": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/dual-wield-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/dual-wield-event.webp"
+  },
+  "feed": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/feed-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/feed-ironclad.webp"
+  },
+  "entrench": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/entrench-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/entrench-event.webp"
+  },
+  "expect_a_fight": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/expect-a-fight-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/expect-a-fight-ironclad.webp"
+  },
+  "flame_barrier": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/flame-barrier-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/flame-barrier-ironclad.webp"
+  },
+  "hellraiser": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hellraiser-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hellraiser-ironclad.webp"
+  },
+  "headbutt": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/headbutt-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/headbutt-ironclad.webp"
+  },
+  "hemokinesis": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hemokinesis-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hemokinesis-ironclad.webp"
+  },
+  "grapple": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/grapple-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/grapple-ironclad.webp"
+  },
+  "havoc": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/havoc-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/havoc-ironclad.webp"
+  },
+  "forgotten_ritual": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/forgotten-ritual-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/forgotten-ritual-ironclad.webp"
+  },
+  "fight_me": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fight-me-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fight-me-ironclad.webp"
+  },
+  "howl_from_beyond": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/howl-from-beyond-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/howl-from-beyond-ironclad.webp"
+  },
+  "juggernaut": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/juggernaut-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/juggernaut-ironclad.webp"
+  },
+  "impervious": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/impervious-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/impervious-ironclad.webp"
+  },
+  "juggling": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/juggling-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/juggling-ironclad.webp"
+  },
+  "inferno": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/inferno-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/inferno-ironclad.webp"
+  },
+  "inflame": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/inflame-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/inflame-ironclad.webp"
+  },
+  "iron_wave": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/iron-wave-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/iron-wave-ironclad.webp"
+  },
+  "infernal_blade": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/infernal-blade-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/infernal-blade-ironclad.webp"
+  },
+  "mangle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/mangle-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/mangle-ironclad.webp"
+  },
+  "molten_fist": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/molten-fist-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/molten-fist-ironclad.webp"
+  },
+  "pacts_end": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pacts-end-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pacts-end-ironclad.webp"
+  },
+  "offering": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/offering-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/offering-ironclad.webp"
+  },
+  "pommel_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pommel-strike-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pommel-strike-ironclad.webp"
+  },
+  "one_two_punch": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/one-two-punch-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/one-two-punch-ironclad.webp"
+  },
+  "pillage": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pillage-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pillage-ironclad.webp"
+  },
+  "perfected_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/perfected-strike-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/perfected-strike-ironclad.webp"
+  },
+  "primal_force": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/primal-force-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/primal-force-ironclad.webp"
+  },
+  "pyre": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pyre-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pyre-ironclad.webp"
+  },
+  "shrug_it_off": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shrug-it-off-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shrug-it-off-ironclad.webp"
+  },
+  "setup_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/setup-strike-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/setup-strike-ironclad.webp"
+  },
+  "rampage": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rampage-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rampage-ironclad.webp"
+  },
+  "rupture": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rupture-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rupture-ironclad.webp"
+  },
+  "rage": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/rage-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/rage-ironclad.webp"
+  },
+  "second_wind": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/second-wind-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/second-wind-ironclad.webp"
+  },
+  "stampede": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/stampede-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/stampede-ironclad.webp"
+  },
+  "spite": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/spite-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/spite-ironclad.webp"
+  },
+  "stomp": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/stomp-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/stomp-ironclad.webp"
+  },
+  "tank": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tank-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tank-ironclad.webp"
+  },
+  "strike_ironclad": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-ironclad.webp"
+  },
+  "stone_armor": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/stone-armor-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/stone-armor-ironclad.webp"
+  },
+  "stoke": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/stoke-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/stoke-ironclad.webp"
+  },
+  "sword_boomerang": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sword-boomerang-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sword-boomerang-ironclad.webp"
+  },
+  "taunt": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/taunt-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/taunt-ironclad.webp"
+  },
+  "thrash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/thrash-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/thrash-ironclad.webp"
+  },
+  "tear_asunder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tear-asunder-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tear-asunder-ironclad.webp"
+  },
+  "thunderclap": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/thunderclap-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/thunderclap-ironclad.webp"
+  },
+  "unmovable": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/unmovable-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/unmovable-ironclad.webp"
+  },
+  "twin_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/twin-strike-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/twin-strike-ironclad.webp"
+  },
+  "true_grit": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/true-grit-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/true-grit-ironclad.webp"
+  },
+  "tremble": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tremble-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tremble-ironclad.webp"
+  },
+  "unrelenting": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/unrelenting-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/unrelenting-ironclad.webp"
+  },
+  "whirlwind": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/whirlwind-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/whirlwind-ironclad.webp"
+  },
+  "uppercut": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/uppercut-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/uppercut-ironclad.webp"
+  },
+  "acrobatics": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/acrobatics-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/acrobatics-silent.webp"
+  },
+  "accelerant": {
+    "normal": "https://cdn.sts2-wiki.org/cards/accelerant.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/accelerant-silent.webp"
+  },
+  "abrasive": {
+    "normal": "https://cdn.sts2-wiki.org/cards/abrasive.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/abrasive-silent.webp"
+  },
+  "accuracy": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/accuracy-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/accuracy-silent.webp"
+  },
+  "vicious": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/vicious-ironclad.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/vicious-ironclad.webp"
+  },
+  "blade_dance": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/blade-dance-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/blade-dance-silent.webp"
+  },
+  "blade_of_ink": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/blade-of-ink-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/blade-of-ink-silent.webp"
+  },
+  "assassinate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/assassinate-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/assassinate-silent.webp"
+  },
+  "adrenaline": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/adrenaline-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/adrenaline-silent.webp"
+  },
+  "afterimage": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/afterimage-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/afterimage-silent.webp"
+  },
+  "backstab": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/backstab-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/backstab-silent.webp"
+  },
+  "backflip": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/backflip-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/backflip-silent.webp"
+  },
+  "anticipate": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/anticipate-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/anticipate-silent.webp"
+  },
+  "blur": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/blur-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/blur-silent.webp"
+  },
+  "bullet_time": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bullet-time-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bullet-time-silent.webp"
+  },
+  "bouncing_flask": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bouncing-flask-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bouncing-flask-silent.webp"
+  },
+  "calculated_gamble": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/calculated-gamble-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/calculated-gamble-silent.webp"
+  },
+  "cloak_and_dagger": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/cloak-and-dagger-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/cloak-and-dagger-silent.webp"
+  },
+  "caltrops": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/caltrops-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/caltrops-event.webp"
+  },
+  "bubble_bubble": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/bubble-bubble-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/bubble-bubble-silent.webp"
+  },
+  "burst": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/burst-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/burst-silent.webp"
+  },
+  "dash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dash-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dash-silent.webp"
+  },
+  "dagger_spray": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dagger-spray-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dagger-spray-silent.webp"
+  },
+  "corrosive_wave": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/corrosive-wave-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/corrosive-wave-silent.webp"
+  },
+  "deflect": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/deflect-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/deflect-silent.webp"
+  },
+  "distraction": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/distraction-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/distraction-event.webp"
+  },
+  "defend_silent": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/defend-silent.webp"
+  },
+  "deadly_poison": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/deadly-poison-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/deadly-poison-silent.webp"
+  },
+  "dagger_throw": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dagger-throw-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dagger-throw-silent.webp"
+  },
+  "dodge_and_roll": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/dodge-and-roll-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/dodge-and-roll-silent.webp"
+  },
+  "finisher": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/finisher-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/finisher-silent.webp"
+  },
+  "fan_of_knives": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/fan-of-knives-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/fan-of-knives-silent.webp"
+  },
+  "escape_plan": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/escape-plan-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/escape-plan-silent.webp"
+  },
+  "echoing_slash": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/echoing-slash-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/echoing-slash-silent.webp"
+  },
+  "expose": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/expose-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/expose-silent.webp"
+  },
+  "expertise": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/expertise-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/expertise-silent.webp"
+  },
+  "envenom": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/envenom-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/envenom-silent.webp"
+  },
+  "hand_trick": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hand-trick-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hand-trick-silent.webp"
+  },
+  "flanking": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/flanking-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/flanking-silent.webp"
+  },
+  "haze": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/haze-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/haze-silent.webp"
+  },
+  "flechettes": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/flechettes-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/flechettes-silent.webp"
+  },
+  "follow_through": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/follow-through-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/follow-through-silent.webp"
+  },
+  "footwork": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/footwork-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/footwork-silent.webp"
+  },
+  "grand_finale": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/grand-finale-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/grand-finale-silent.webp"
+  },
+  "flick_flack": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/flick-flack-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/flick-flack-silent.webp"
+  },
+  "memento_mori": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/memento-mori-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/memento-mori-silent.webp"
+  },
+  "leading_strike": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/leading-strike-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/leading-strike-silent.webp"
+  },
+  "infinite_blades": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/infinite-blades-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/infinite-blades-silent.webp"
+  },
+  "master_planner": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/master-planner-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/master-planner-silent.webp"
+  },
+  "hidden_daggers": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/hidden-daggers-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/hidden-daggers-silent.webp"
+  },
+  "malaise": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/malaise-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/malaise-silent.webp"
+  },
+  "knife_trap": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/knife-trap-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/knife-trap-silent.webp"
+  },
+  "leg_sweep": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/leg-sweep-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/leg-sweep-silent.webp"
+  },
+  "phantom_blades": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/phantom-blades-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/phantom-blades-silent.webp"
+  },
+  "outmaneuver": {
+    "normal": "https://cdn.sts2-wiki.org/cards-imported/outmaneuver-event.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-imported/outmaneuver-event.webp"
+  },
+  "mirage": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/mirage-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/mirage-silent.webp"
+  },
+  "nightmare": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/nightmare-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/nightmare-silent.webp"
+  },
+  "neutralize": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/neutralize-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/neutralize-silent.webp"
+  },
+  "murder": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/murder-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/murder-silent.webp"
+  },
+  "outbreak": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/outbreak-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/outbreak-silent.webp"
+  },
+  "noxious_fumes": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/noxious-fumes-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/noxious-fumes-silent.webp"
+  },
+  "reflex": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/reflex-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/reflex-silent.webp"
+  },
+  "prepared": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/prepared-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/prepared-silent.webp"
+  },
+  "pinpoint": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pinpoint-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pinpoint-silent.webp"
+  },
+  "predator": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/predator-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/predator-silent.webp"
+  },
+  "pounce": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/pounce-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/pounce-silent.webp"
+  },
+  "piercing_wail": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/piercing-wail-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/piercing-wail-silent.webp"
+  },
+  "poisoned_stab": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/poisoned-stab-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/poisoned-stab-silent.webp"
+  },
+  "precise_cut": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/precise-cut-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/precise-cut-silent.webp"
+  },
+  "sneaky": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sneaky-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sneaky-silent.webp"
+  },
+  "ricochet": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/ricochet-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/ricochet-silent.webp"
+  },
+  "serpent_form": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/serpent-form-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/serpent-form-silent.webp"
+  },
+  "shadowmeld": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shadowmeld-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shadowmeld-silent.webp"
+  },
+  "slice": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/slice-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/slice-silent.webp"
+  },
+  "snakebite": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/snakebite-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/snakebite-silent.webp"
+  },
+  "skewer": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/skewer-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/skewer-silent.webp"
+  },
+  "shadow_step": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/shadow-step-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/shadow-step-silent.webp"
+  },
+  "tactician": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tactician-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tactician-silent.webp"
+  },
+  "survivor": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/survivor-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/survivor-silent.webp"
+  },
+  "suppress": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/suppress-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/suppress-silent.webp"
+  },
+  "storm_of_steel": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/storm-of-steel-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/storm-of-steel-silent.webp"
+  },
+  "strike_silent": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-sts2wiki/strike-silent.webp"
+  },
+  "strangle": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/strangle-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/strangle-silent.webp"
+  },
+  "sucker_punch": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/sucker-punch-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/sucker-punch-silent.webp"
+  },
+  "speedster": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/speedster-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/speedster-silent.webp"
+  },
+  "the_hunt": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/the-hunt-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/the-hunt-silent.webp"
+  },
+  "untouchable": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/untouchable-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/untouchable-silent.webp"
+  },
+  "well_laid_plans": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/well-laid-plans-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/well-laid-plans-silent.webp"
+  },
+  "tools_of_the_trade": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tools-of-the-trade-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tools-of-the-trade-silent.webp"
+  },
+  "wraith_form": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/wraith-form-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/wraith-form-silent.webp"
+  },
+  "up_my_sleeve": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/up-my-sleeve-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/up-my-sleeve-silent.webp"
+  },
+  "tracking": {
+    "normal": "https://cdn.sts2-wiki.org/cards-sts2wiki/tracking-silent.webp",
+    "upgraded": "https://cdn.sts2-wiki.org/cards-upgraded/tracking-silent.webp"
+  }
+}

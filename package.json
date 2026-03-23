@@ -1,0 +1,26 @@
+{
+  "name": "sts2-card-searcher",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "sync:data": "node scripts/enrich-json.mjs",
+    "build": "npm run sync:data && vite build",
+    "preview": "vite preview",
+    "download:images": "node scripts/download-images.mjs",
+    "sync:all": "npm run sync:data && npm run download:images"
+  },
+  "dependencies": {
+    "opencc-js": "^1.0.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
